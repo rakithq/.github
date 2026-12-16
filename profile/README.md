@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="rakit-wordmark-dark.svg">
-  <img alt="Rakit" src="rakit-wordmark-light.svg" width="271" height="120">
+  <source media="(prefers-color-scheme: dark)" srcset="../brand/rakit/rakit-wordmark-dark.svg">
+  <img alt="Rakit" src="../brand/rakit/rakit-wordmark-light.svg" height="120">
 </picture>
 
 Rakit is a family of C++ libraries for game engines. Each library does one
