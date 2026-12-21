@@ -2,8 +2,18 @@
 
 ## Supported versions
 
-Rakit has no release yet. When releases start, only the latest release gets
-security fixes.
+Each library has its own version, and all libraries are before version 1.0.
+Only the latest minor version of each library gets security fixes. A fix comes
+in a new patch release of that minor version.
+
+| Library | Gets security fixes | No security fixes |
+| --- | --- | --- |
+| [Rakit UI](https://github.com/rakithq/rakit-ui/releases) | 0.2.x | 0.1.x |
+| [Rakit Audio](https://github.com/rakithq/rakit-audio/releases) | 0.1.x | none |
+
+When a new minor version is released, the minor version before it gets no more
+fixes. Before 1.0, a new minor version can break the API, so read the
+`CHANGELOG.md` of the library before you update.
 
 ## Report a vulnerability
 
