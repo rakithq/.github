@@ -7,11 +7,13 @@ Rakit is a family of C++ libraries for game engines. Each library does one
 job well and you can use it alone:
 
 - **[Rakit UI](https://github.com/rakithq/rakit-ui)**: game UI with HTML and
-  CSS, for native game engines. Version 0.1.0 is released. Milestone 1 (a main
-  menu and a settings screen) is done.
+  CSS, for native game engines. The latest release is
+  [0.2.0](https://github.com/rakithq/rakit-ui/releases/tag/v0.2.0).
+  Milestone 1 (a main menu and a settings screen) is done.
 - **[Rakit Audio](https://github.com/rakithq/rakit-audio)**: a mixer and
-  data-driven sound events, for native game engines. It is in development.
-  Milestone 1 is in progress.
+  data-driven sound events, for native game engines. The latest release is
+  [0.1.0](https://github.com/rakithq/rakit-audio/releases/tag/v0.1.0).
+  Milestone 1 (a sound test room) is done.
 - Libraries for rendering and more are planned.
 
 Each library starts from the
